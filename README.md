@@ -47,13 +47,6 @@ This project is deployed on Render.
 
 🔗 Live Website:https://company-website-lt-supercom.onrender.com/
 
-⚠️ 📌 Important Notes
-
-❌ Do NOT upload node_modules
-📁 Ensure .gitignore is configured properly
-⚡ Always run npm run build before deployment
-🔧 Set correct base path in vite.config.ts
-
 👨‍💻 🧑‍💼 Developer
 
 Arib Rais Khan
